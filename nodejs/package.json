@@ -1,0 +1,23 @@
+{
+  "name": "unit-test-intro-nodejs",
+  "version": "1.0.0",
+  "description": "Unit testing introduction for Node.js using Jest",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "test:verbose": "jest --verbose"
+  },
+  "keywords": [
+    "unit-test",
+    "jest",
+    "testing",
+    "tutorial"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
